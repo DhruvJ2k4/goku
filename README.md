@@ -1,6 +1,8 @@
+<p align="center"><a href="https://dhruvj2k4.github.io/#print-logistic"><img width="160" src=".github/readme/logistic.png" alt="A sigmoid curve and a single probability estimate"></a></p>
+
 # Logistic regression from first principles
 
-[Open the worked notebook](Bias2_0.ipynb)
+**[Move the slope and the threshold](https://dhruvj2k4.github.io/#print-logistic)** · [Open the worked notebook](Bias2_0.ipynb)
 
 I used this notebook to connect the equations for logistic regression and gradient descent to the implementation. Start with the sigmoid, then follow the weight updates.
 
